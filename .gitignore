@@ -1,0 +1,21 @@
+# Common
+.DS_Store
+Thumbs.db
+
+# Python
+python/.venv/
+python/.pytest_cache/
+python/.ruff_cache/
+python/**/__pycache__/
+python/**/.mypy_cache/
+python/dist/
+python/build/
+python/*.egg-info/
+
+# Java / Gradle
+java/.gradle/
+java/build/
+java/out/
+java/.idea/
+java/*.iml
+
